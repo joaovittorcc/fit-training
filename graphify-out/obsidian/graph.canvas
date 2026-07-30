@@ -1,0 +1,1518 @@
+{
+  "nodes": [
+    {
+      "id": "g0",
+      "type": "group",
+      "label": "Entregaveis da Landing Page",
+      "x": 0,
+      "y": 0,
+      "width": 1100,
+      "height": 520,
+      "color": "1"
+    },
+    {
+      "id": "n_resumo_projeto_cta_final",
+      "type": "file",
+      "file": "CTA Final (spec).md",
+      "x": 20,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_depoimentos",
+      "type": "file",
+      "file": "Depoimentos (spec).md",
+      "x": 220,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_design_system_asset",
+      "type": "file",
+      "file": "Design System Asset.md",
+      "x": 420,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_screen_desktop_preview",
+      "type": "file",
+      "file": "Desktop Landing Page Screenshot.md",
+      "x": 620,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_fade_in_animation",
+      "type": "file",
+      "file": "Fade-In Entrance Animation.md",
+      "x": 820,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_project",
+      "type": "file",
+      "file": "Fit Training Academia Project.md",
+      "x": 20,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_landing_page",
+      "type": "file",
+      "file": "Fit Training Landing Page (HTML Export).md",
+      "x": 220,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_footer",
+      "type": "file",
+      "file": "Footer Section.md",
+      "x": 420,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_hero",
+      "type": "file",
+      "file": "Hero (spec).md",
+      "x": 620,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_screen_hero_barbell",
+      "type": "file",
+      "file": "Hero Barbell Visual.md",
+      "x": 820,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_hero_headline",
+      "type": "file",
+      "file": "Hero Headline SUA META NOSSA MISSAO.md",
+      "x": 20,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_hero",
+      "type": "file",
+      "file": "Hero Section.md",
+      "x": 220,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_landing_v1",
+      "type": "file",
+      "file": "Landing Page V1.md",
+      "x": 420,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_landing_v2",
+      "type": "file",
+      "file": "Landing Page V2.md",
+      "x": 620,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_next_real_pricing",
+      "type": "file",
+      "file": "Next Step Real Pricing and Schedule.md",
+      "x": 820,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_next_real_photos",
+      "type": "file",
+      "file": "Next Step Real Unit Photos.md",
+      "x": 20,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_rodape",
+      "type": "file",
+      "file": "Rodape (spec).md",
+      "x": 220,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_cdn_dependencies",
+      "type": "file",
+      "file": "Tailwind and Google Fonts CDN Dependencies.md",
+      "x": 420,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g1",
+      "type": "group",
+      "label": "Identidade de Marca e Conversao",
+      "x": 1180,
+      "y": 0,
+      "width": 880,
+      "height": 520,
+      "color": "2"
+    },
+    {
+      "id": "n_design_absolute_black",
+      "type": "file",
+      "file": "Absolute Black Base (0A0A0A).md",
+      "x": 1200,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_brand_color_tokens",
+      "type": "file",
+      "file": "Brand Color Tokens.md",
+      "x": 1400,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_bright_yellow",
+      "type": "file",
+      "file": "Bright Yellow Secondary.md",
+      "x": 1600,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_button_component",
+      "type": "file",
+      "file": "Button Component Spec.md",
+      "x": 1800,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_chip_badge_component",
+      "type": "file",
+      "file": "Chip and Badge Component Spec.md",
+      "x": 1200,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_electric_cyan",
+      "type": "file",
+      "file": "Electric Cyan Primary.md",
+      "x": 1400,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_fit_training_design_system",
+      "type": "file",
+      "file": "Fit Training Design System.md",
+      "x": 1600,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_high_contrast_kinetic",
+      "type": "file",
+      "file": "High-Contrast Kinetic Aesthetic.md",
+      "x": 1800,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_input_field_component",
+      "type": "file",
+      "file": "Input Field Component Spec.md",
+      "x": 1200,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_whatsapp_cta_navbar",
+      "type": "file",
+      "file": "Navbar WhatsApp CTA.md",
+      "x": 1400,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_no_gradient_rule",
+      "type": "file",
+      "file": "No Cyan-Yellow Gradient Rule.md",
+      "x": 1600,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_no_emoji_rule",
+      "type": "file",
+      "file": "No Emoji Rule.md",
+      "x": 1800,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_palette_spec",
+      "type": "file",
+      "file": "PRD Palette Spec.md",
+      "x": 1200,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_prd",
+      "type": "file",
+      "file": "Project PRD.md",
+      "x": 1400,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_whatsapp_conversion",
+      "type": "file",
+      "file": "WhatsApp-Only Conversion Strategy.md",
+      "x": 1600,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g2",
+      "type": "group",
+      "label": "Tipografia e Tokens de Layout",
+      "x": 2140,
+      "y": 0,
+      "width": 880,
+      "height": 420,
+      "color": "3"
+    },
+    {
+      "id": "n_design_spacing_scale",
+      "type": "file",
+      "file": "8px Spacing Scale.md",
+      "x": 2160,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_anton_headlines",
+      "type": "file",
+      "file": "Anton All-Caps Headlines.md",
+      "x": 2360,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_caveat_emphasis",
+      "type": "file",
+      "file": "Caveat Emphasis Accent.md",
+      "x": 2560,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_border_radius_override",
+      "type": "file",
+      "file": "Global 0px Border Radius Override.md",
+      "x": 2760,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_inter_body",
+      "type": "file",
+      "file": "Inter Body Text.md",
+      "x": 2160,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_mobile_reflow",
+      "type": "file",
+      "file": "Mobile Headline Reflow.md",
+      "x": 2360,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_next_mobile_first",
+      "type": "file",
+      "file": "Next Step Mobile-First Version.md",
+      "x": 2560,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_no_dash_rule",
+      "type": "file",
+      "file": "No Em Dash Rule.md",
+      "x": 2760,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_progress_bar_component",
+      "type": "file",
+      "file": "Progress Bar Component Spec.md",
+      "x": 2160,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_tailwind_config",
+      "type": "file",
+      "file": "Tailwind Theme Config.md",
+      "x": 2360,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_typographic_hierarchy",
+      "type": "file",
+      "file": "Typographic Hierarchy.md",
+      "x": 2560,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_zero_border_radius",
+      "type": "file",
+      "file": "Zero Border Radius Shape Rule.md",
+      "x": 2760,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g3",
+      "type": "group",
+      "label": "Navegacao e Secoes Ausentes",
+      "x": 0,
+      "y": 600,
+      "width": 880,
+      "height": 420,
+      "color": "4"
+    },
+    {
+      "id": "n_resumo_projeto_eleven_sections",
+      "type": "file",
+      "file": "11 Required Sections.md",
+      "x": 20,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_dangling_anchors",
+      "type": "file",
+      "file": "Dangling Nav Anchors.md",
+      "x": 220,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_grade_horarios",
+      "type": "file",
+      "file": "Grade de Horarios (spec).md",
+      "x": 420,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_nav_observer",
+      "type": "file",
+      "file": "IntersectionObserver Nav Active State.md",
+      "x": 620,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_localizacao",
+      "type": "file",
+      "file": "Localizacao e Horarios (spec).md",
+      "x": 20,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_mobile_menu_button",
+      "type": "file",
+      "file": "Mobile Menu Button Without Handler.md",
+      "x": 220,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_modalidades",
+      "type": "file",
+      "file": "Modalidades (spec).md",
+      "x": 420,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_nav_link_underline",
+      "type": "file",
+      "file": "Nav Link Underline Effect.md",
+      "x": 620,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_navbar",
+      "type": "file",
+      "file": "Navbar (spec).md",
+      "x": 20,
+      "y": 840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_navbar",
+      "type": "file",
+      "file": "Navbar Section.md",
+      "x": 220,
+      "y": 840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_planos",
+      "type": "file",
+      "file": "Planos (spec).md",
+      "x": 420,
+      "y": 840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_smooth_scroll",
+      "type": "file",
+      "file": "Smooth Scroll Anchor Handler.md",
+      "x": 620,
+      "y": 840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g4",
+      "type": "group",
+      "label": "Secao Sobre e Cards",
+      "x": 1180,
+      "y": 600,
+      "width": 660,
+      "height": 420,
+      "color": "5"
+    },
+    {
+      "id": "n_design_interaction_depth",
+      "type": "file",
+      "file": "Border-Change Interaction Depth.md",
+      "x": 1200,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_card_component",
+      "type": "file",
+      "file": "Card Component Spec.md",
+      "x": 1400,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_card_hover",
+      "type": "file",
+      "file": "Card Hover Yellow Border.md",
+      "x": 1600,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_fixed_12_column_grid",
+      "type": "file",
+      "file": "Fixed 12-Column Grid.md",
+      "x": 1200,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_screen_gym_interior",
+      "type": "file",
+      "file": "Gym Interior Photo.md",
+      "x": 1400,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_intentional_density",
+      "type": "file",
+      "file": "Intentional Density Layout Philosophy.md",
+      "x": 1600,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_sobre",
+      "type": "file",
+      "file": "Sobre  A Academia (spec).md",
+      "x": 1200,
+      "y": 840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_sobre",
+      "type": "file",
+      "file": "Sobre  A Estrutura Section.md",
+      "x": 1400,
+      "y": 840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_diferenciais",
+      "type": "file",
+      "file": "Three Differentiators.md",
+      "x": 1600,
+      "y": 840,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g5",
+      "type": "group",
+      "label": "Prova Social e Camadas Tonais",
+      "x": 2140,
+      "y": 600,
+      "width": 660,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "n_design_deep_navy",
+      "type": "file",
+      "file": "Deep Navy Surface (12284D).md",
+      "x": 2160,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_screen_metrics_row",
+      "type": "file",
+      "file": "Metrics Row Render.md",
+      "x": 2360,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_resumo_projeto_prova_social",
+      "type": "file",
+      "file": "Prova Social (spec).md",
+      "x": 2560,
+      "y": 680,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_code_social_proof",
+      "type": "file",
+      "file": "Social Proof Metrics Band.md",
+      "x": 2160,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_tonal_layers_elevation",
+      "type": "file",
+      "file": "Tonal Layers and Bold Borders Elevation.md",
+      "x": 2360,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_design_list_component",
+      "type": "file",
+      "file": "Workout List Component Spec.md",
+      "x": 2560,
+      "y": 760,
+      "width": 180,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_design_fit_training_design_system_code_landing_page",
+      "fromNode": "n_design_fit_training_design_system",
+      "toNode": "n_code_landing_page",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_design_fit_training_design_system_design_absolute_black",
+      "fromNode": "n_design_fit_training_design_system",
+      "toNode": "n_design_absolute_black",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_fit_training_design_system_design_bright_yellow",
+      "fromNode": "n_design_fit_training_design_system",
+      "toNode": "n_design_bright_yellow",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_fit_training_design_system_design_deep_navy",
+      "fromNode": "n_design_fit_training_design_system",
+      "toNode": "n_design_deep_navy",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_fit_training_design_system_design_electric_cyan",
+      "fromNode": "n_design_fit_training_design_system",
+      "toNode": "n_design_electric_cyan",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_fit_training_design_system_design_fixed_12_column_grid",
+      "fromNode": "n_design_fit_training_design_system",
+      "toNode": "n_design_fixed_12_column_grid",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_fit_training_design_system_design_spacing_scale",
+      "fromNode": "n_design_fit_training_design_system",
+      "toNode": "n_design_spacing_scale",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_fit_training_design_system_design_typographic_hierarchy",
+      "fromNode": "n_design_fit_training_design_system",
+      "toNode": "n_design_typographic_hierarchy",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_fit_training_design_system_design_high_contrast_kinetic",
+      "fromNode": "n_design_fit_training_design_system",
+      "toNode": "n_design_high_contrast_kinetic",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_design_fit_training_design_system_resumo_projeto_palette_spec",
+      "fromNode": "n_design_fit_training_design_system",
+      "toNode": "n_resumo_projeto_palette_spec",
+      "label": "semantically_similar_to [AMBIGUOUS]"
+    },
+    {
+      "id": "e_design_high_contrast_kinetic_code_landing_page",
+      "fromNode": "n_design_high_contrast_kinetic",
+      "toNode": "n_code_landing_page",
+      "label": "implements [INFERRED]"
+    },
+    {
+      "id": "e_design_high_contrast_kinetic_resumo_projeto_no_emoji_rule",
+      "fromNode": "n_design_high_contrast_kinetic",
+      "toNode": "n_resumo_projeto_no_emoji_rule",
+      "label": "conceptually_related_to [INFERRED]"
+    },
+    {
+      "id": "e_design_high_contrast_kinetic_screen_hero_barbell",
+      "fromNode": "n_design_high_contrast_kinetic",
+      "toNode": "n_screen_hero_barbell",
+      "label": "implements [INFERRED]"
+    },
+    {
+      "id": "e_design_absolute_black_code_brand_color_tokens",
+      "fromNode": "n_design_absolute_black",
+      "toNode": "n_code_brand_color_tokens",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_design_absolute_black_design_card_component",
+      "fromNode": "n_design_absolute_black",
+      "toNode": "n_design_card_component",
+      "label": "references [INFERRED]"
+    },
+    {
+      "id": "e_design_absolute_black_design_input_field_component",
+      "fromNode": "n_design_absolute_black",
+      "toNode": "n_design_input_field_component",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_absolute_black_screen_hero_barbell",
+      "fromNode": "n_design_absolute_black",
+      "toNode": "n_screen_hero_barbell",
+      "label": "implements [INFERRED]"
+    },
+    {
+      "id": "e_design_electric_cyan_code_brand_color_tokens",
+      "fromNode": "n_design_electric_cyan",
+      "toNode": "n_code_brand_color_tokens",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_design_electric_cyan_design_button_component",
+      "fromNode": "n_design_electric_cyan",
+      "toNode": "n_design_button_component",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_electric_cyan_design_input_field_component",
+      "fromNode": "n_design_electric_cyan",
+      "toNode": "n_design_input_field_component",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_electric_cyan_design_list_component",
+      "fromNode": "n_design_electric_cyan",
+      "toNode": "n_design_list_component",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_electric_cyan_design_no_gradient_rule",
+      "fromNode": "n_design_electric_cyan",
+      "toNode": "n_design_no_gradient_rule",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_design_electric_cyan_design_progress_bar_component",
+      "fromNode": "n_design_electric_cyan",
+      "toNode": "n_design_progress_bar_component",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_electric_cyan_resumo_projeto_palette_spec",
+      "fromNode": "n_design_electric_cyan",
+      "toNode": "n_resumo_projeto_palette_spec",
+      "label": "semantically_similar_to [INFERRED]"
+    },
+    {
+      "id": "e_design_bright_yellow_code_brand_color_tokens",
+      "fromNode": "n_design_bright_yellow",
+      "toNode": "n_code_brand_color_tokens",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_design_bright_yellow_design_button_component",
+      "fromNode": "n_design_bright_yellow",
+      "toNode": "n_design_button_component",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_bright_yellow_design_chip_badge_component",
+      "fromNode": "n_design_bright_yellow",
+      "toNode": "n_design_chip_badge_component",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_bright_yellow_design_interaction_depth",
+      "fromNode": "n_design_bright_yellow",
+      "toNode": "n_design_interaction_depth",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_bright_yellow_design_no_gradient_rule",
+      "fromNode": "n_design_bright_yellow",
+      "toNode": "n_design_no_gradient_rule",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_design_deep_navy_code_brand_color_tokens",
+      "fromNode": "n_design_deep_navy",
+      "toNode": "n_code_brand_color_tokens",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_design_deep_navy_code_social_proof",
+      "fromNode": "n_design_deep_navy",
+      "toNode": "n_code_social_proof",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_design_deep_navy_design_list_component",
+      "fromNode": "n_design_deep_navy",
+      "toNode": "n_design_list_component",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_deep_navy_design_progress_bar_component",
+      "fromNode": "n_design_deep_navy",
+      "toNode": "n_design_progress_bar_component",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_deep_navy_design_tonal_layers_elevation",
+      "fromNode": "n_design_deep_navy",
+      "toNode": "n_design_tonal_layers_elevation",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_design_deep_navy_screen_metrics_row",
+      "fromNode": "n_design_deep_navy",
+      "toNode": "n_screen_metrics_row",
+      "label": "implements [INFERRED]"
+    },
+    {
+      "id": "e_design_anton_headlines_code_hero_headline",
+      "fromNode": "n_design_anton_headlines",
+      "toNode": "n_code_hero_headline",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_design_anton_headlines_code_tailwind_config",
+      "fromNode": "n_design_anton_headlines",
+      "toNode": "n_code_tailwind_config",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_design_anton_headlines_design_mobile_reflow",
+      "fromNode": "n_design_anton_headlines",
+      "toNode": "n_design_mobile_reflow",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_design_anton_headlines_design_typographic_hierarchy",
+      "fromNode": "n_design_anton_headlines",
+      "toNode": "n_design_typographic_hierarchy",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_anton_headlines_design_zero_border_radius",
+      "fromNode": "n_design_anton_headlines",
+      "toNode": "n_design_zero_border_radius",
+      "label": "conceptually_related_to [EXTRACTED]"
+    },
+    {
+      "id": "e_design_inter_body_code_tailwind_config",
+      "fromNode": "n_design_inter_body",
+      "toNode": "n_code_tailwind_config",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_design_inter_body_design_typographic_hierarchy",
+      "fromNode": "n_design_inter_body",
+      "toNode": "n_design_typographic_hierarchy",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_caveat_emphasis_code_tailwind_config",
+      "fromNode": "n_design_caveat_emphasis",
+      "toNode": "n_code_tailwind_config",
+      "label": "implements [AMBIGUOUS]"
+    },
+    {
+      "id": "e_design_caveat_emphasis_design_typographic_hierarchy",
+      "fromNode": "n_design_caveat_emphasis",
+      "toNode": "n_design_typographic_hierarchy",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_design_typographic_hierarchy_resumo_projeto_no_dash_rule",
+      "fromNode": "n_design_typographic_hierarchy",
+      "toNode": "n_resumo_projeto_no_dash_rule",
+      "label": "conceptually_related_to [INFERRED]"
+    },
+    {
+      "id": "e_design_fixed_12_column_grid_code_hero",
+      "fromNode": "n_design_fixed_12_column_grid",
+      "toNode": "n_code_hero",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_design_fixed_12_column_grid_code_sobre",
+      "fromNode": "n_design_fixed_12_column_grid",
+      "toNode": "n_code_sobre",
+      "label": "implements [INFERRED]"
+    },
+    {
+      "id": "e_design_fixed_12_column_grid_design_intentional_density",
+      "fromNode": "n_design_fixed_12_column_grid",
+      "toNode": "n_design_intentional_density",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_design_mobile_reflow_resumo_projeto_next_mobile_first",
+      "fromNode": "n_design_mobile_reflow",
+      "toNode": "n_resumo_projeto_next_mobile_first",
+      "label": "references [INFERRED]"
+    },
+    {
+      "id": "e_design_tonal_layers_elevation_code_social_proof",
+      "fromNode": "n_design_tonal_layers_elevation",
+      "toNode": "n_code_social_proof",
+      "label": "implements [INFERRED]"
+    },
+    {
+      "id": "e_design_tonal_layers_elevation_design_card_component",
+      "fromNode": "n_design_tonal_layers_elevation",
+      "toNode": "n_design_card_component",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_design_zero_border_radius_code_border_radius_override",
+      "fromNode": "n_design_zero_border_radius",
+      "toNode": "n_code_border_radius_override",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_design_zero_border_radius_design_button_component",
+      "fromNode": "n_design_zero_border_radius",
+      "toNode": "n_design_button_component",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_design_zero_border_radius_design_progress_bar_component",
+      "fromNode": "n_design_zero_border_radius",
+      "toNode": "n_design_progress_bar_component",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_design_interaction_depth_code_card_hover",
+      "fromNode": "n_design_interaction_depth",
+      "toNode": "n_code_card_hover",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_design_interaction_depth_design_card_component",
+      "fromNode": "n_design_interaction_depth",
+      "toNode": "n_design_card_component",
+      "label": "rationale_for [EXTRACTED]"
+    },
+    {
+      "id": "e_design_button_component_code_whatsapp_cta_navbar",
+      "fromNode": "n_design_button_component",
+      "toNode": "n_code_whatsapp_cta_navbar",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_design_card_component_screen_gym_interior",
+      "fromNode": "n_design_card_component",
+      "toNode": "n_screen_gym_interior",
+      "label": "implements [INFERRED]"
+    },
+    {
+      "id": "e_design_spacing_scale_code_tailwind_config",
+      "fromNode": "n_design_spacing_scale",
+      "toNode": "n_code_tailwind_config",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_code_landing_page_code_cdn_dependencies",
+      "fromNode": "n_code_landing_page",
+      "toNode": "n_code_cdn_dependencies",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_landing_page_code_footer",
+      "fromNode": "n_code_landing_page",
+      "toNode": "n_code_footer",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_landing_page_code_hero",
+      "fromNode": "n_code_landing_page",
+      "toNode": "n_code_hero",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_landing_page_code_navbar",
+      "fromNode": "n_code_landing_page",
+      "toNode": "n_code_navbar",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_landing_page_code_sobre",
+      "fromNode": "n_code_landing_page",
+      "toNode": "n_code_sobre",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_landing_page_code_social_proof",
+      "fromNode": "n_code_landing_page",
+      "toNode": "n_code_social_proof",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_landing_page_code_tailwind_config",
+      "fromNode": "n_code_landing_page",
+      "toNode": "n_code_tailwind_config",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_landing_page_resumo_projeto_landing_v2",
+      "fromNode": "n_code_landing_page",
+      "toNode": "n_resumo_projeto_landing_v2",
+      "label": "implements [INFERRED]"
+    },
+    {
+      "id": "e_code_landing_page_resumo_projeto_cta_final",
+      "fromNode": "n_code_landing_page",
+      "toNode": "n_resumo_projeto_cta_final",
+      "label": "conceptually_related_to [AMBIGUOUS]"
+    },
+    {
+      "id": "e_code_landing_page_resumo_projeto_depoimentos",
+      "fromNode": "n_code_landing_page",
+      "toNode": "n_resumo_projeto_depoimentos",
+      "label": "conceptually_related_to [AMBIGUOUS]"
+    },
+    {
+      "id": "e_code_landing_page_screen_desktop_preview",
+      "fromNode": "n_code_landing_page",
+      "toNode": "n_screen_desktop_preview",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_tailwind_config_code_border_radius_override",
+      "fromNode": "n_code_tailwind_config",
+      "toNode": "n_code_border_radius_override",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_tailwind_config_code_brand_color_tokens",
+      "fromNode": "n_code_tailwind_config",
+      "toNode": "n_code_brand_color_tokens",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_brand_color_tokens_resumo_projeto_palette_spec",
+      "fromNode": "n_code_brand_color_tokens",
+      "toNode": "n_resumo_projeto_palette_spec",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_code_navbar_code_dangling_anchors",
+      "fromNode": "n_code_navbar",
+      "toNode": "n_code_dangling_anchors",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_navbar_code_mobile_menu_button",
+      "fromNode": "n_code_navbar",
+      "toNode": "n_code_mobile_menu_button",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_navbar_code_nav_link_underline",
+      "fromNode": "n_code_navbar",
+      "toNode": "n_code_nav_link_underline",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_navbar_code_whatsapp_cta_navbar",
+      "fromNode": "n_code_navbar",
+      "toNode": "n_code_whatsapp_cta_navbar",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_navbar_resumo_projeto_navbar",
+      "fromNode": "n_code_navbar",
+      "toNode": "n_resumo_projeto_navbar",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_code_navbar_code_smooth_scroll",
+      "fromNode": "n_code_navbar",
+      "toNode": "n_code_smooth_scroll",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_whatsapp_cta_navbar_resumo_projeto_whatsapp_conversion",
+      "fromNode": "n_code_whatsapp_cta_navbar",
+      "toNode": "n_resumo_projeto_whatsapp_conversion",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_code_hero_code_fade_in_animation",
+      "fromNode": "n_code_hero",
+      "toNode": "n_code_fade_in_animation",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_hero_code_hero_headline",
+      "fromNode": "n_code_hero",
+      "toNode": "n_code_hero_headline",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_hero_resumo_projeto_hero",
+      "fromNode": "n_code_hero",
+      "toNode": "n_resumo_projeto_hero",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_code_hero_screen_hero_barbell",
+      "fromNode": "n_code_hero",
+      "toNode": "n_screen_hero_barbell",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_hero_headline_code_cdn_dependencies",
+      "fromNode": "n_code_hero_headline",
+      "toNode": "n_code_cdn_dependencies",
+      "label": "references [INFERRED]"
+    },
+    {
+      "id": "e_code_social_proof_resumo_projeto_prova_social",
+      "fromNode": "n_code_social_proof",
+      "toNode": "n_resumo_projeto_prova_social",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_code_social_proof_screen_metrics_row",
+      "fromNode": "n_code_social_proof",
+      "toNode": "n_screen_metrics_row",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_sobre_code_card_hover",
+      "fromNode": "n_code_sobre",
+      "toNode": "n_code_card_hover",
+      "label": "conceptually_related_to [AMBIGUOUS]"
+    },
+    {
+      "id": "e_code_sobre_code_nav_observer",
+      "fromNode": "n_code_sobre",
+      "toNode": "n_code_nav_observer",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_sobre_code_diferenciais",
+      "fromNode": "n_code_sobre",
+      "toNode": "n_code_diferenciais",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_sobre_resumo_projeto_sobre",
+      "fromNode": "n_code_sobre",
+      "toNode": "n_resumo_projeto_sobre",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_code_sobre_screen_gym_interior",
+      "fromNode": "n_code_sobre",
+      "toNode": "n_screen_gym_interior",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_code_footer_resumo_projeto_next_real_pricing",
+      "fromNode": "n_code_footer",
+      "toNode": "n_resumo_projeto_next_real_pricing",
+      "label": "conceptually_related_to [AMBIGUOUS]"
+    },
+    {
+      "id": "e_code_footer_resumo_projeto_rodape",
+      "fromNode": "n_code_footer",
+      "toNode": "n_resumo_projeto_rodape",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_code_smooth_scroll_code_dangling_anchors",
+      "fromNode": "n_code_smooth_scroll",
+      "toNode": "n_code_dangling_anchors",
+      "label": "conceptually_related_to [INFERRED]"
+    },
+    {
+      "id": "e_code_nav_observer_code_dangling_anchors",
+      "fromNode": "n_code_nav_observer",
+      "toNode": "n_code_dangling_anchors",
+      "label": "conceptually_related_to [INFERRED]"
+    },
+    {
+      "id": "e_code_nav_observer_code_nav_link_underline",
+      "fromNode": "n_code_nav_observer",
+      "toNode": "n_code_nav_link_underline",
+      "label": "shares_data_with [EXTRACTED]"
+    },
+    {
+      "id": "e_code_dangling_anchors_resumo_projeto_eleven_sections",
+      "fromNode": "n_code_dangling_anchors",
+      "toNode": "n_resumo_projeto_eleven_sections",
+      "label": "conceptually_related_to [INFERRED]"
+    },
+    {
+      "id": "e_code_dangling_anchors_resumo_projeto_grade_horarios",
+      "fromNode": "n_code_dangling_anchors",
+      "toNode": "n_resumo_projeto_grade_horarios",
+      "label": "references [INFERRED]"
+    },
+    {
+      "id": "e_code_dangling_anchors_resumo_projeto_localizacao",
+      "fromNode": "n_code_dangling_anchors",
+      "toNode": "n_resumo_projeto_localizacao",
+      "label": "references [INFERRED]"
+    },
+    {
+      "id": "e_code_dangling_anchors_resumo_projeto_modalidades",
+      "fromNode": "n_code_dangling_anchors",
+      "toNode": "n_resumo_projeto_modalidades",
+      "label": "references [INFERRED]"
+    },
+    {
+      "id": "e_code_dangling_anchors_resumo_projeto_planos",
+      "fromNode": "n_code_dangling_anchors",
+      "toNode": "n_resumo_projeto_planos",
+      "label": "references [INFERRED]"
+    },
+    {
+      "id": "e_code_dangling_anchors_screen_desktop_preview",
+      "fromNode": "n_code_dangling_anchors",
+      "toNode": "n_screen_desktop_preview",
+      "label": "conceptually_related_to [INFERRED]"
+    },
+    {
+      "id": "e_code_cdn_dependencies_resumo_projeto_next_real_photos",
+      "fromNode": "n_code_cdn_dependencies",
+      "toNode": "n_resumo_projeto_next_real_photos",
+      "label": "conceptually_related_to [INFERRED]"
+    },
+    {
+      "id": "e_resumo_projeto_project_resumo_projeto_design_system_asset",
+      "fromNode": "n_resumo_projeto_project",
+      "toNode": "n_resumo_projeto_design_system_asset",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_project_resumo_projeto_landing_v1",
+      "fromNode": "n_resumo_projeto_project",
+      "toNode": "n_resumo_projeto_landing_v1",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_project_resumo_projeto_landing_v2",
+      "fromNode": "n_resumo_projeto_project",
+      "toNode": "n_resumo_projeto_landing_v2",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_project_resumo_projeto_next_mobile_first",
+      "fromNode": "n_resumo_projeto_project",
+      "toNode": "n_resumo_projeto_next_mobile_first",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_project_resumo_projeto_next_real_photos",
+      "fromNode": "n_resumo_projeto_project",
+      "toNode": "n_resumo_projeto_next_real_photos",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_project_resumo_projeto_next_real_pricing",
+      "fromNode": "n_resumo_projeto_project",
+      "toNode": "n_resumo_projeto_next_real_pricing",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_project_resumo_projeto_prd",
+      "fromNode": "n_resumo_projeto_project",
+      "toNode": "n_resumo_projeto_prd",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_design_system_asset_resumo_projeto_palette_spec",
+      "fromNode": "n_resumo_projeto_design_system_asset",
+      "toNode": "n_resumo_projeto_palette_spec",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_landing_v1_resumo_projeto_landing_v2",
+      "fromNode": "n_resumo_projeto_landing_v1",
+      "toNode": "n_resumo_projeto_landing_v2",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_landing_v2_resumo_projeto_eleven_sections",
+      "fromNode": "n_resumo_projeto_landing_v2",
+      "toNode": "n_resumo_projeto_eleven_sections",
+      "label": "implements [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_landing_v2_screen_desktop_preview",
+      "fromNode": "n_resumo_projeto_landing_v2",
+      "toNode": "n_screen_desktop_preview",
+      "label": "references [INFERRED]"
+    },
+    {
+      "id": "e_resumo_projeto_prd_resumo_projeto_no_dash_rule",
+      "fromNode": "n_resumo_projeto_prd",
+      "toNode": "n_resumo_projeto_no_dash_rule",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_prd_resumo_projeto_no_emoji_rule",
+      "fromNode": "n_resumo_projeto_prd",
+      "toNode": "n_resumo_projeto_no_emoji_rule",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_prd_resumo_projeto_palette_spec",
+      "fromNode": "n_resumo_projeto_prd",
+      "toNode": "n_resumo_projeto_palette_spec",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_prd_resumo_projeto_whatsapp_conversion",
+      "fromNode": "n_resumo_projeto_prd",
+      "toNode": "n_resumo_projeto_whatsapp_conversion",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_eleven_sections_resumo_projeto_cta_final",
+      "fromNode": "n_resumo_projeto_eleven_sections",
+      "toNode": "n_resumo_projeto_cta_final",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_eleven_sections_resumo_projeto_depoimentos",
+      "fromNode": "n_resumo_projeto_eleven_sections",
+      "toNode": "n_resumo_projeto_depoimentos",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_eleven_sections_resumo_projeto_grade_horarios",
+      "fromNode": "n_resumo_projeto_eleven_sections",
+      "toNode": "n_resumo_projeto_grade_horarios",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_eleven_sections_resumo_projeto_hero",
+      "fromNode": "n_resumo_projeto_eleven_sections",
+      "toNode": "n_resumo_projeto_hero",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_eleven_sections_resumo_projeto_localizacao",
+      "fromNode": "n_resumo_projeto_eleven_sections",
+      "toNode": "n_resumo_projeto_localizacao",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_eleven_sections_resumo_projeto_modalidades",
+      "fromNode": "n_resumo_projeto_eleven_sections",
+      "toNode": "n_resumo_projeto_modalidades",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_eleven_sections_resumo_projeto_navbar",
+      "fromNode": "n_resumo_projeto_eleven_sections",
+      "toNode": "n_resumo_projeto_navbar",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_eleven_sections_resumo_projeto_planos",
+      "fromNode": "n_resumo_projeto_eleven_sections",
+      "toNode": "n_resumo_projeto_planos",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_eleven_sections_resumo_projeto_prova_social",
+      "fromNode": "n_resumo_projeto_eleven_sections",
+      "toNode": "n_resumo_projeto_prova_social",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_eleven_sections_resumo_projeto_rodape",
+      "fromNode": "n_resumo_projeto_eleven_sections",
+      "toNode": "n_resumo_projeto_rodape",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_eleven_sections_resumo_projeto_sobre",
+      "fromNode": "n_resumo_projeto_eleven_sections",
+      "toNode": "n_resumo_projeto_sobre",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_resumo_projeto_next_real_photos_screen_desktop_preview",
+      "fromNode": "n_resumo_projeto_next_real_photos",
+      "toNode": "n_screen_desktop_preview",
+      "label": "conceptually_related_to [INFERRED]"
+    },
+    {
+      "id": "e_screen_desktop_preview_screen_gym_interior",
+      "fromNode": "n_screen_desktop_preview",
+      "toNode": "n_screen_gym_interior",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_screen_desktop_preview_screen_hero_barbell",
+      "fromNode": "n_screen_desktop_preview",
+      "toNode": "n_screen_hero_barbell",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_screen_desktop_preview_screen_metrics_row",
+      "fromNode": "n_screen_desktop_preview",
+      "toNode": "n_screen_metrics_row",
+      "label": "references [EXTRACTED]"
+    }
+  ]
+}

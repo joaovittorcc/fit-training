@@ -1,0 +1,22 @@
+{
+  "DESIGN.md": {
+    "mtime": 1785387792.0,
+    "ast_hash": "3aa89bc3e37b8cdaeb297397bafba331",
+    "semantic_hash": "3aa89bc3e37b8cdaeb297397bafba331"
+  },
+  "RESUMO_PROJETO.md": {
+    "mtime": 1785377383.5421627,
+    "ast_hash": "109c786afa1b23805867558079e0084c",
+    "semantic_hash": "109c786afa1b23805867558079e0084c"
+  },
+  "code.html": {
+    "mtime": 1785387792.0,
+    "ast_hash": "1b064eab156a3c812357cc61aacd4fac",
+    "semantic_hash": "1b064eab156a3c812357cc61aacd4fac"
+  },
+  "screen.png": {
+    "mtime": 1785387792.0,
+    "ast_hash": "8ad35f3e0f794ed12025a2e1cec081c5",
+    "semantic_hash": "8ad35f3e0f794ed12025a2e1cec081c5"
+  }
+}

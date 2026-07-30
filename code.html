@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fit Training Academia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Caveat&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#353534",
+                        "primary": "#69d3ff",
+                        "on-primary-fixed-variant": "#004d64",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-container": "#201f1f",
+                        "secondary": "#fff3d4",
+                        "on-surface-variant": "#bcc8d0",
+                        "error": "#ffb4ab",
+                        "tertiary-fixed": "#d8e2ff",
+                        "outline": "#879299",
+                        "surface-dim": "#131313",
+                        "surface-container-low": "#1c1b1b",
+                        "on-primary-fixed": "#001f2a",
+                        "surface-container-lowest": "#0e0e0e",
+                        "inverse-on-surface": "#313030",
+                        "on-error": "#690005",
+                        "background": "#131313",
+                        "primary-fixed-dim": "#69d3ff",
+                        "on-tertiary-container": "#283c62",
+                        "on-tertiary": "#1b3055",
+                        "secondary-fixed": "#ffe177",
+                        "on-tertiary-fixed-variant": "#33466d",
+                        "on-secondary-fixed": "#231b00",
+                        "inverse-primary": "#006684",
+                        "surface-container-high": "#2a2a2a",
+                        "on-secondary-fixed-variant": "#554500",
+                        "primary-container": "#00b4e6",
+                        "tertiary-container": "#93a7d3",
+                        "surface": "#131313",
+                        "secondary-container": "#fed400",
+                        "on-tertiary-fixed": "#021a3f",
+                        "outline-variant": "#3d484e",
+                        "tertiary-fixed-dim": "#b2c6f4",
+                        "surface-container-highest": "#353534",
+                        "on-secondary-container": "#6f5c00",
+                        "on-primary": "#003546",
+                        "tertiary": "#b2c6f4",
+                        "on-primary-container": "#004156",
+                        "error-container": "#93000a",
+                        "primary-fixed": "#bee9ff",
+                        "on-error-container": "#ffdad6",
+                        "on-surface": "#e5e2e1",
+                        "on-secondary": "#3b2f00",
+                        "surface-tint": "#69d3ff",
+                        "secondary-fixed-dim": "#ebc300",
+                        "on-background": "#e5e2e1",
+                        "surface-bright": "#3a3939",
+                        
+                        "brand-black": "#0A0A0A",
+                        "brand-cyan": "#00B4E6",
+                        "brand-yellow": "#FFD400",
+                        "brand-navy": "#12284D"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "0px"
+                    },
+                    "spacing": {
+                        "stack-md": "12px",
+                        "gutter": "16px",
+                        "container-margin": "24px",
+                        "stack-sm": "4px",
+                        "stack-lg": "24px",
+                        "section-gap": "80px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Anton", "sans-serif"],
+                        "emphasis-accent": ["Caveat", "cursive"],
+                        "headline-lg": ["Anton", "sans-serif"],
+                        "body-md": ["Inter", "sans-serif"],
+                        "body-lg": ["Inter", "sans-serif"],
+                        "display-lg": ["Anton", "sans-serif"],
+                        "label-sm": ["Inter", "sans-serif"],
+                        "headline-lg-mobile": ["Anton", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "32px", "fontWeight": "400"}],
+                        "emphasis-accent": ["24px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["48px", {"lineHeight": "48px", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "500"}],
+                        "display-lg": ["80px", {"lineHeight": "80px", "letterSpacing": "0.02em", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["36px", {"lineHeight": "36px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #0A0A0A; color: #e5e2e1; }
+        .border-cyan { border-color: #00B4E6; }
+        .text-cyan { color: #00B4E6; }
+        .bg-cyan { background-color: #00B4E6; }
+        .text-yellow { color: #FFD400; }
+        .bg-yellow { background-color: #FFD400; }
+        .bg-navy { background-color: #12284D; }
+        
+        .nav-link { position: relative; }
+        .nav-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background-color: #00B4E6; transition: width 0.3s ease; }
+        .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+        
+        .card-hover:hover { border-color: #FFD400; }
+        
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fade-in { animation: fadeIn 0.8s ease-out forwards; }
+
+        /* Demo markers. Outlined cyan so they read as meta info, never as brand content.
+           Kept distinct from the solid yellow section badges. */
+        .demo-tag {
+            display: inline-flex; align-items: center; gap: 8px; width: fit-content;
+            border: 1px solid #00B4E6; color: #00B4E6;
+            padding: 4px 12px;
+            font-family: Inter, sans-serif; font-size: 12px; font-weight: 700;
+            line-height: 16px; letter-spacing: 0.05em; text-transform: uppercase;
+        }
+        .demo-tag .material-symbols-outlined { font-size: 16px; }
+
+        /* Kinetic reveals. Sharp transitions only, no blur and no soft easing. */
+        @keyframes wipeUp { from { clip-path: inset(102% 0 0 0); transform: translateY(24px); } to { clip-path: inset(-15% 0 0 0); transform: translateY(0); } }
+        @keyframes revealUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes barGrow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+        @keyframes slowZoom { from { transform: scale(1.12); } to { transform: scale(1); } }
+        @keyframes hintPulse { 0%, 100% { transform: translateY(0); opacity: 1; } 50% { transform: translateY(8px); opacity: 0.4; } }
+
+        .wipe { display: block; animation: wipeUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) both; }
+        .reveal { animation: revealUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
+        .bar-grow { transform-origin: left center; animation: barGrow 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
+        .slow-zoom { animation: slowZoom 16s ease-out both; }
+        .scroll-hint { animation: hintPulse 2s ease-in-out infinite; }
+
+        .d1 { animation-delay: 0.10s; }
+        .d2 { animation-delay: 0.28s; }
+        .d3 { animation-delay: 0.46s; }
+        .d4 { animation-delay: 0.62s; }
+        .d5 { animation-delay: 0.78s; }
+        .d6 { animation-delay: 0.96s; }
+
+        /* Scroll-triggered metrics. Hidden only when JS is available to reveal them. */
+        .metric { transition: opacity 0.6s ease-out, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+        .js-anim .metric { opacity: 0; transform: translateY(20px); }
+        .js-anim .metric.is-in { opacity: 1; transform: translateY(0); }
+        .metric:nth-child(2) { transition-delay: 0.12s; }
+        .metric:nth-child(3) { transition-delay: 0.24s; }
+
+        @media (prefers-reduced-motion: reduce) {
+            .wipe, .reveal, .bar-grow, .slow-zoom, .scroll-hint, .animate-fade-in { animation: none !important; }
+            .metric { opacity: 1 !important; transform: none !important; transition: none !important; }
+        }
+    </style>
+<script>
+        // Marks that JS is available, so scroll-revealed elements may start hidden.
+        document.documentElement.classList.add('js-anim');
+    </script>
+</head>
+<body class="font-body-md antialiased overflow-x-hidden selection:bg-brand-cyan selection:text-brand-black">
+<!-- Demo bar + Navbar share one fixed wrapper so the nav always sits below the bar -->
+<div class="fixed top-0 left-0 w-full z-50" id="site-header">
+<!-- 0. Aviso de demonstração -->
+<div class="bg-brand-yellow text-brand-black">
+<div class="max-w-7xl mx-auto px-container-margin py-2 flex items-center justify-center gap-2 text-center">
+<span class="material-symbols-outlined text-base shrink-0">campaign</span>
+<p class="font-label-sm text-label-sm uppercase m-0 leading-tight">Modelo demonstrativo. Textos, cores, fotos e seções podem ser alterados conforme sua preferência.</p>
+</div>
+</div>
+<!-- 1. Navbar -->
+<nav class="w-full bg-background/95 dark:bg-background/95 border-b border-outline-variant/20 backdrop-blur-md">
+<div class="flex justify-between items-center px-container-margin py-4 max-w-7xl mx-auto">
+<a class="font-headline-md text-headline-md italic uppercase tracking-tighter text-primary dark:text-primary" href="#">
+                FT
+            </a>
+<div class="hidden md:flex gap-8 items-center text-label-sm font-label-sm uppercase tracking-widest">
+<a class="nav-link text-on-surface hover:text-primary transition-colors" href="#sobre">Sobre</a>
+<a class="nav-link text-on-surface hover:text-primary transition-colors" href="#modalidades">Modalidades</a>
+<a class="nav-link text-on-surface hover:text-primary transition-colors" href="#horarios">Horários</a>
+<a class="nav-link text-on-surface hover:text-primary transition-colors" href="#planos">Planos</a>
+<a class="nav-link text-on-surface hover:text-primary transition-colors" href="#localizacao">Localização</a>
+</div>
+<a class="hidden md:flex bg-brand-cyan text-brand-black font-label-sm text-label-sm uppercase px-6 py-3 hover:bg-brand-yellow transition-colors border border-brand-cyan hover:border-brand-yellow" href="https://wa.me/556236073873?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20a%20Fit%20Training!" rel="noopener noreferrer" target="_blank">
+                FALE NO WHATSAPP
+            </a>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+</div>
+<!-- 2. Hero -->
+<header class="relative min-h-screen flex items-center justify-center pt-40 pb-16 md:pt-36 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-brand-black/75 z-10"></div>
+<div class="w-full h-full bg-cover bg-center slow-zoom" data-alt="A gritty, high-contrast black and white photograph of a heavy barbell loaded with iron plates on a rugged gym floor. Dramatic lighting highlights the texture of the knurling and the chalk dust in the air. The mood is intense, disciplined, and focused, reflecting a raw strength training environment without modern softness." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA-y4-J9YdhXKNEsk-SbAyQMZwmUV6Q6qxgXIH1OlnxnUqTzMCLXCJbkn0_30fl5_EPGttw0dMJNXDHakxEzbR1CzmrpWDtzOLD4_4pVGExXvhP_02T4zUnzXRCBVlqLHbYhKLMs34bFrTgpayksK3XuGHIj6PKeeeduPN_EoFCjjA8EdgqUyZ08WKWxjRJ4mSILoWR4D1XduZLPmpR_K5KW-0yIoZlm_fw_5xStBLYHMNih30fxdOM=w1920-h1080-c')"></div>
+</div>
+<div class="relative z-10 w-full max-w-4xl mx-auto px-container-margin flex flex-col items-center text-center gap-stack-lg">
+<span class="reveal d1 font-label-sm text-label-sm uppercase tracking-widest text-brand-yellow">FIT TRAINING ACADEMIA</span>
+<h1 class="font-display-lg text-headline-lg md:text-display-lg uppercase text-on-surface m-0 p-0 leading-none">
+<span class="wipe d2">SUA META,</span>
+<span class="wipe d3 text-brand-cyan mt-2">NOSSA MISSÃO</span>
+</h1>
+<div class="bar-grow d4 h-0.5 w-24 bg-brand-cyan"></div>
+<p class="reveal d4 font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                Evolução, disciplina e constância. Aqui você não é só mais um aluno.
+            </p>
+<div class="reveal d5 flex flex-col sm:flex-row gap-4 mt-4 items-center">
+<a class="bg-brand-cyan text-brand-black font-label-sm text-label-sm uppercase px-8 py-4 text-center hover:bg-brand-yellow transition-colors inline-block w-fit border border-brand-cyan hover:border-brand-yellow" href="#planos">
+                    COMEÇAR AGORA
+                </a>
+<a class="border border-brand-yellow text-brand-yellow font-label-sm text-label-sm uppercase px-8 py-4 text-center hover:bg-brand-yellow hover:text-brand-black transition-colors inline-block w-fit" href="#modalidades">
+                    VER MODALIDADES
+                </a>
+</div>
+<a aria-label="Rolar para a próxima seção" class="reveal d6 mt-8 text-brand-cyan hover:text-brand-yellow transition-colors" href="#sobre">
+<span class="material-symbols-outlined scroll-hint block text-3xl">keyboard_double_arrow_down</span>
+</a>
+</div>
+</header>
+<!-- 3. Social Proof -->
+<section class="py-12 bg-brand-navy border-y border-outline-variant/20">
+<div class="max-w-7xl mx-auto px-container-margin flex flex-wrap justify-center items-center gap-12 md:gap-24 text-center">
+<div class="metric flex flex-col items-center">
+<span class="font-headline-md text-headline-md text-brand-yellow" data-count="4.8" data-decimals="1">4.8</span>
+<div class="flex text-brand-yellow mt-1">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+</div>
+<div class="metric flex flex-col items-center">
+<span class="font-headline-md text-headline-md text-brand-cyan" data-count="324">324</span>
+<span class="font-label-sm text-label-sm text-on-surface uppercase mt-2">Avaliações</span>
+</div>
+<div class="metric flex flex-col items-center">
+<span class="font-headline-md text-headline-md text-brand-yellow" data-count="7">7</span>
+<span class="font-label-sm text-label-sm text-on-surface uppercase mt-2">Dias na semana</span>
+</div>
+<div class="w-full flex justify-center">
+<div class="demo-tag"><span class="material-symbols-outlined">edit_note</span>Números de exemplo</div>
+</div>
+</div>
+</section>
+<!-- 4. A Academia (Sobre) -->
+<section class="py-section-gap bg-brand-black" id="sobre">
+<div class="max-w-7xl mx-auto px-container-margin grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="flex flex-col gap-stack-lg">
+<div class="inline-block bg-brand-yellow text-brand-black font-label-sm text-label-sm uppercase px-2 py-1 w-fit">A ESTRUTURA</div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase text-on-surface leading-tight">
+                    TREINO DE VERDADE PARA <span class="text-brand-cyan">RESULTADOS REAIS</span>
+</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    Nossa estrutura foi desenhada para quem leva o treino a sério. Equipamentos de alta performance, ambiente focado e profissionais dedicados à sua evolução.
+                </p>
+<div class="flex flex-col gap-6 mt-4">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-brand-cyan text-3xl">fitness_center</span>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase mb-1">Equipamentos Premium</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Maquinário atualizado e biomecânica perfeita para extrair o máximo do seu corpo.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-brand-cyan text-3xl">groups</span>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase mb-1">Acompanhamento Real</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Professores no salão corrigindo posturas e ajustando intensidades.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-brand-cyan text-3xl">air</span>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase mb-1">Ambiente Climatizado</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Infraestrutura completa para garantir rendimento mesmo nos dias mais quentes.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative h-[600px] border border-outline-variant/20">
+<div class="absolute inset-0 bg-cover bg-center grayscale filter" data-alt="A wide shot of a modern, brutalist gym interior characterized by absolute black walls, heavy steel equipment, and stark white lighting. The atmosphere is serious and high-contrast, avoiding soft colors. Sharp shadows define the geometric layout of the training space, emphasizing discipline and performance." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCSwbrIh7ZhrVt7nQluPxiu_jCwNQVTWTmkw1sT2WCA_PhCd-1eHj1Iy52mG280QQxMP1DMUymGGeZZxZpaXzPN1bU2P1-1my3L40IlpeG7HklULl4gNySc66mC31aVSTG4g6BhBrIcpwNBBtK_7qPTfY8vAPTitKieCCpdim5_6EOI6QnKw9XYclXsZ_ecaQXvE5k1h3Q8fJOGaqpdP27d9gAS-FfdjI_-aonpNPjz0XVyE91NC-Fi=w1200-h1200-c')"></div>
+<div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-brand-black to-transparent">
+<div class="border-l-4 border-brand-cyan pl-4">
+<p class="font-headline-md text-headline-md uppercase text-on-surface m-0">ESPAÇO AMPLO</p>
+<p class="font-label-sm text-label-sm text-brand-yellow uppercase mt-1">SEM FILAS, MAIS FOCO</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Modalidades -->
+<section class="py-section-gap bg-brand-black border-t border-outline-variant/20" id="modalidades">
+<div class="max-w-7xl mx-auto px-container-margin flex flex-col gap-stack-lg">
+<div class="flex flex-wrap items-center gap-3">
+<div class="inline-block bg-brand-yellow text-brand-black font-label-sm text-label-sm uppercase px-2 py-1 w-fit">O TREINO</div>
+<div class="demo-tag"><span class="material-symbols-outlined">edit_note</span>Textos de exemplo</div>
+</div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase text-on-surface leading-tight max-w-3xl">
+                ESCOLHA SUA <span class="text-brand-cyan">MODALIDADE</span>
+</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+                Do ferro puro ao treino em grupo. Todas as modalidades com acompanhamento de professor no salão.
+            </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter mt-8">
+<div class="card-hover border border-[#C8C8C8]/20 bg-brand-black p-8 flex flex-col gap-stack-md transition-colors">
+<span class="material-symbols-outlined text-brand-cyan text-4xl">fitness_center</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface m-0">MUSCULAÇÃO</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Salão completo de peso livre e máquinas. Ficha montada e ajustada conforme sua evolução.</p>
+</div>
+<div class="card-hover border border-[#C8C8C8]/20 bg-brand-black p-8 flex flex-col gap-stack-md transition-colors">
+<span class="material-symbols-outlined text-brand-cyan text-4xl">directions_run</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface m-0">CARDIO</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Esteiras, bikes e elípticos para condicionamento, resistência e queima calórica.</p>
+</div>
+<div class="card-hover border border-[#C8C8C8]/20 bg-brand-black p-8 flex flex-col gap-stack-md transition-colors">
+<span class="material-symbols-outlined text-brand-cyan text-4xl">groups</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface m-0">COLETIVAS</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Aulas em grupo com energia alta. Ritmo puxado, professor conduzindo do início ao fim.</p>
+</div>
+<div class="card-hover border border-[#C8C8C8]/20 bg-brand-black p-8 flex flex-col gap-stack-md transition-colors">
+<span class="material-symbols-outlined text-brand-cyan text-4xl">sports_martial_arts</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface m-0">FUNCIONAL</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Movimento, força e mobilidade. Circuitos que treinam o corpo como uma unidade.</p>
+</div>
+<div class="card-hover border border-[#C8C8C8]/20 bg-brand-black p-8 flex flex-col gap-stack-md transition-colors">
+<span class="material-symbols-outlined text-brand-cyan text-4xl">self_improvement</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface m-0">ALONGAMENTO</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Mobilidade e recuperação. Essencial para quem treina forte e quer durar.</p>
+</div>
+<div class="card-hover border border-[#C8C8C8]/20 bg-brand-black p-8 flex flex-col gap-stack-md transition-colors">
+<span class="material-symbols-outlined text-brand-cyan text-4xl">person_check</span>
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface m-0">PERSONAL</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Treino individualizado do início ao fim, com profissional dedicado só a você.</p>
+</div>
+</div>
+<a class="bg-brand-cyan text-brand-black font-label-sm text-label-sm uppercase px-8 py-4 text-center hover:bg-brand-yellow transition-colors inline-block w-fit border border-brand-cyan hover:border-brand-yellow mt-8" href="https://wa.me/556236073873?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20as%20modalidades%20da%20Fit%20Training." rel="noopener noreferrer" target="_blank">
+                TIRAR DÚVIDAS NO WHATSAPP
+            </a>
+</div>
+</section>
+<!-- 6. Grade de Horários -->
+<!-- PLACEHOLDER: substituir --:-- pela grade oficial da unidade -->
+<section class="py-section-gap bg-brand-navy border-t border-outline-variant/20" id="horarios">
+<div class="max-w-7xl mx-auto px-container-margin flex flex-col gap-stack-lg">
+<div class="flex flex-wrap items-center gap-3">
+<div class="inline-block bg-brand-yellow text-brand-black font-label-sm text-label-sm uppercase px-2 py-1 w-fit">A GRADE</div>
+<div class="demo-tag"><span class="material-symbols-outlined">edit_note</span>Grade de exemplo</div>
+</div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase text-on-surface leading-tight max-w-3xl">
+                HORÁRIOS DAS <span class="text-brand-cyan">AULAS</span>
+</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+                Musculação com acesso livre em todo o horário de funcionamento. Coletivas em horário fixo.
+            </p>
+<div class="overflow-x-auto mt-8 border border-[#C8C8C8]/20">
+<table class="w-full min-w-[640px] border-collapse text-left">
+<thead>
+<tr class="bg-brand-black">
+<th class="font-label-sm text-label-sm uppercase text-brand-yellow px-6 py-4">Modalidade</th>
+<th class="font-label-sm text-label-sm uppercase text-on-surface px-6 py-4">Seg a Sex</th>
+<th class="font-label-sm text-label-sm uppercase text-on-surface px-6 py-4">Sábado</th>
+<th class="font-label-sm text-label-sm uppercase text-on-surface px-6 py-4">Domingo</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-body-md text-on-surface-variant">
+<tr class="bg-brand-navy border-t border-[#C8C8C8]/20">
+<td class="px-6 py-4 border-l-2 border-brand-cyan text-on-surface uppercase font-label-sm text-label-sm">Musculação</td>
+<td class="px-6 py-4">--:-- as --:--</td>
+<td class="px-6 py-4">--:-- as --:--</td>
+<td class="px-6 py-4">--:-- as --:--</td>
+</tr>
+<tr class="bg-brand-black border-t border-[#C8C8C8]/20">
+<td class="px-6 py-4 text-on-surface uppercase font-label-sm text-label-sm">Cardio</td>
+<td class="px-6 py-4">--:-- as --:--</td>
+<td class="px-6 py-4">--:-- as --:--</td>
+<td class="px-6 py-4">--:-- as --:--</td>
+</tr>
+<tr class="bg-brand-navy border-t border-[#C8C8C8]/20">
+<td class="px-6 py-4 text-on-surface uppercase font-label-sm text-label-sm">Coletivas</td>
+<td class="px-6 py-4">--:-- e --:--</td>
+<td class="px-6 py-4">--:--</td>
+<td class="px-6 py-4">Sem aula</td>
+</tr>
+<tr class="bg-brand-black border-t border-[#C8C8C8]/20">
+<td class="px-6 py-4 text-on-surface uppercase font-label-sm text-label-sm">Funcional</td>
+<td class="px-6 py-4">--:-- e --:--</td>
+<td class="px-6 py-4">--:--</td>
+<td class="px-6 py-4">Sem aula</td>
+</tr>
+<tr class="bg-brand-navy border-t border-[#C8C8C8]/20">
+<td class="px-6 py-4 text-on-surface uppercase font-label-sm text-label-sm">Alongamento</td>
+<td class="px-6 py-4">--:--</td>
+<td class="px-6 py-4">--:--</td>
+<td class="px-6 py-4">Sem aula</td>
+</tr>
+</tbody>
+</table>
+</div>
+<a class="border border-brand-yellow text-brand-yellow font-label-sm text-label-sm uppercase px-8 py-4 text-center hover:bg-brand-yellow hover:text-brand-black transition-colors inline-block w-fit mt-8" href="https://wa.me/556236073873?text=Ol%C3%A1%2C%20quero%20confirmar%20os%20hor%C3%A1rios%20das%20aulas%20da%20Fit%20Training." rel="noopener noreferrer" target="_blank">
+                CONFIRMAR HORÁRIO NO WHATSAPP
+            </a>
+</div>
+</section>
+<!-- 7. Planos -->
+<!-- PLACEHOLDER: substituir R$ 000 pelos valores reais -->
+<section class="py-section-gap bg-brand-black border-t border-outline-variant/20" id="planos">
+<div class="max-w-7xl mx-auto px-container-margin flex flex-col gap-stack-lg">
+<div class="flex flex-wrap items-center gap-3">
+<div class="inline-block bg-brand-yellow text-brand-black font-label-sm text-label-sm uppercase px-2 py-1 w-fit">OS PLANOS</div>
+<div class="demo-tag"><span class="material-symbols-outlined">edit_note</span>Valores de exemplo</div>
+</div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase text-on-surface leading-tight max-w-3xl">
+                ESCOLHA E <span class="text-brand-cyan">COMECE HOJE</span>
+</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+                Sem taxa escondida. Sem burocracia. Fale no WhatsApp e garanta sua condição.
+            </p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mt-8 items-start">
+<div class="card-hover border border-[#C8C8C8]/20 bg-brand-black p-8 flex flex-col gap-stack-lg transition-colors">
+<h3 class="font-label-sm text-label-sm uppercase text-on-surface-variant m-0">MENSAL</h3>
+<div class="flex items-end gap-2">
+<span class="font-body-md text-body-md text-on-surface-variant">R$</span>
+<span class="font-display-lg text-headline-lg text-on-surface leading-none">000</span>
+<span class="font-body-md text-body-md text-on-surface-variant">/mes</span>
+</div>
+<div class="h-px w-full bg-[#C8C8C8]/20"></div>
+<ul class="flex flex-col gap-stack-md m-0 p-0 list-none">
+<li class="flex items-start gap-3 font-body-md text-body-md text-on-surface-variant"><span class="material-symbols-outlined text-brand-cyan text-xl">check</span>Acesso livre à musculação</li>
+<li class="flex items-start gap-3 font-body-md text-body-md text-on-surface-variant"><span class="material-symbols-outlined text-brand-cyan text-xl">check</span>Área de cardio completa</li>
+<li class="flex items-start gap-3 font-body-md text-body-md text-on-surface-variant"><span class="material-symbols-outlined text-brand-cyan text-xl">check</span>Ficha de treino inicial</li>
+</ul>
+<a class="border border-brand-yellow text-brand-yellow font-label-sm text-label-sm uppercase px-6 py-4 text-center hover:bg-brand-yellow hover:text-brand-black transition-colors mt-auto" href="https://wa.me/556236073873?text=Ol%C3%A1%2C%20quero%20contratar%20o%20plano%20Mensal%20da%20Fit%20Training." rel="noopener noreferrer" target="_blank">
+                        QUERO ESTE
+                    </a>
+</div>
+<div class="border-2 border-brand-cyan bg-brand-navy p-8 flex flex-col gap-stack-lg relative">
+<div class="absolute top-0 right-0 bg-brand-yellow text-brand-black font-label-sm text-label-sm uppercase px-3 py-1">MAIS PROCURADO</div>
+<h3 class="font-label-sm text-label-sm uppercase text-brand-cyan m-0">TRIMESTRAL</h3>
+<div class="flex items-end gap-2">
+<span class="font-body-md text-body-md text-on-surface-variant">R$</span>
+<span class="font-display-lg text-display-lg text-on-surface leading-none">000</span>
+<span class="font-body-md text-body-md text-on-surface-variant">/mes</span>
+</div>
+<div class="h-px w-full bg-[#C8C8C8]/20"></div>
+<ul class="flex flex-col gap-stack-md m-0 p-0 list-none">
+<li class="flex items-start gap-3 font-body-md text-body-md text-on-surface"><span class="material-symbols-outlined text-brand-cyan text-xl">check</span>Tudo do plano Mensal</li>
+<li class="flex items-start gap-3 font-body-md text-body-md text-on-surface"><span class="material-symbols-outlined text-brand-cyan text-xl">check</span>Todas as aulas coletivas</li>
+<li class="flex items-start gap-3 font-body-md text-body-md text-on-surface"><span class="material-symbols-outlined text-brand-cyan text-xl">check</span>Reavaliação de treino mensal</li>
+<li class="flex items-start gap-3 font-body-md text-body-md text-on-surface"><span class="material-symbols-outlined text-brand-cyan text-xl">check</span>Sem taxa de adesão</li>
+</ul>
+<a class="bg-brand-cyan text-brand-black font-label-sm text-label-sm uppercase px-6 py-4 text-center hover:bg-brand-yellow transition-colors border border-brand-cyan hover:border-brand-yellow mt-auto" href="https://wa.me/556236073873?text=Ol%C3%A1%2C%20quero%20contratar%20o%20plano%20Trimestral%20da%20Fit%20Training." rel="noopener noreferrer" target="_blank">
+                        QUERO ESTE
+                    </a>
+</div>
+<div class="card-hover border border-[#C8C8C8]/20 bg-brand-black p-8 flex flex-col gap-stack-lg transition-colors">
+<h3 class="font-label-sm text-label-sm uppercase text-on-surface-variant m-0">ANUAL</h3>
+<div class="flex items-end gap-2">
+<span class="font-body-md text-body-md text-on-surface-variant">R$</span>
+<span class="font-display-lg text-headline-lg text-on-surface leading-none">000</span>
+<span class="font-body-md text-body-md text-on-surface-variant">/mes</span>
+</div>
+<div class="h-px w-full bg-[#C8C8C8]/20"></div>
+<ul class="flex flex-col gap-stack-md m-0 p-0 list-none">
+<li class="flex items-start gap-3 font-body-md text-body-md text-on-surface-variant"><span class="material-symbols-outlined text-brand-cyan text-xl">check</span>Tudo do plano Trimestral</li>
+<li class="flex items-start gap-3 font-body-md text-body-md text-on-surface-variant"><span class="material-symbols-outlined text-brand-cyan text-xl">check</span>Melhor valor por mês</li>
+<li class="flex items-start gap-3 font-body-md text-body-md text-on-surface-variant"><span class="material-symbols-outlined text-brand-cyan text-xl">check</span>Avaliação física completa</li>
+</ul>
+<a class="border border-brand-yellow text-brand-yellow font-label-sm text-label-sm uppercase px-6 py-4 text-center hover:bg-brand-yellow hover:text-brand-black transition-colors mt-auto" href="https://wa.me/556236073873?text=Ol%C3%A1%2C%20quero%20contratar%20o%20plano%20Anual%20da%20Fit%20Training." rel="noopener noreferrer" target="_blank">
+                        QUERO ESTE
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Depoimentos -->
+<!-- PLACEHOLDER: substituir pelos depoimentos reais dos alunos -->
+<section class="py-section-gap bg-brand-navy border-t border-outline-variant/20" id="depoimentos">
+<div class="max-w-7xl mx-auto px-container-margin flex flex-col gap-stack-lg">
+<div class="flex flex-wrap items-center gap-3">
+<div class="inline-block bg-brand-yellow text-brand-black font-label-sm text-label-sm uppercase px-2 py-1 w-fit">QUEM TREINA AQUI</div>
+<div class="demo-tag"><span class="material-symbols-outlined">edit_note</span>Depoimentos de exemplo</div>
+</div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase text-on-surface leading-tight max-w-3xl">
+                RESULTADO DE <span class="text-brand-cyan">GENTE REAL</span>
+</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mt-8">
+<div class="card-hover border border-[#C8C8C8]/20 bg-brand-black p-8 flex flex-col gap-stack-lg transition-colors">
+<div class="flex text-brand-yellow">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant border-l-2 border-brand-cyan pl-4 m-0">
+                        Depoimento do aluno entra aqui. Espaço reservado para o texto real coletado no Google ou no Instagram.
+                    </p>
+<div class="font-label-sm text-label-sm uppercase text-brand-yellow">NOME DO ALUNO</div>
+</div>
+<div class="card-hover border border-[#C8C8C8]/20 bg-brand-black p-8 flex flex-col gap-stack-lg transition-colors">
+<div class="flex text-brand-yellow">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant border-l-2 border-brand-cyan pl-4 m-0">
+                        Depoimento do aluno entra aqui. Espaço reservado para o texto real coletado no Google ou no Instagram.
+                    </p>
+<div class="font-label-sm text-label-sm uppercase text-brand-yellow">NOME DO ALUNO</div>
+</div>
+<div class="card-hover border border-[#C8C8C8]/20 bg-brand-black p-8 flex flex-col gap-stack-lg transition-colors">
+<div class="flex text-brand-yellow">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant border-l-2 border-brand-cyan pl-4 m-0">
+                        Depoimento do aluno entra aqui. Espaço reservado para o texto real coletado no Google ou no Instagram.
+                    </p>
+<div class="font-label-sm text-label-sm uppercase text-brand-yellow">NOME DO ALUNO</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 9. Localização e Horários -->
+<!-- PLACEHOLDER: inserir endereco completo, embed do mapa e horario real de funcionamento -->
+<section class="py-section-gap bg-brand-black border-t border-outline-variant/20" id="localizacao">
+<div class="max-w-7xl mx-auto px-container-margin grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+<div class="flex flex-col gap-stack-lg">
+<div class="flex flex-wrap items-center gap-3">
+<div class="inline-block bg-brand-yellow text-brand-black font-label-sm text-label-sm uppercase px-2 py-1 w-fit">ONDE ESTAMOS</div>
+<div class="demo-tag"><span class="material-symbols-outlined">edit_note</span>Endereço de exemplo</div>
+</div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase text-on-surface leading-tight">
+                    VENHA <span class="text-brand-cyan">TREINAR</span>
+</h2>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-brand-cyan text-3xl">location_on</span>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase mb-1">Endereço</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm m-0">Rua, número, bairro, Goiânia, GO</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-brand-cyan text-3xl">schedule</span>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase mb-1">Funcionamento</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm m-0">Segunda a sexta, --:-- as --:--</p>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm m-0">Sábado, --:-- as --:--</p>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm m-0">Domingo, --:-- as --:--</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-brand-cyan text-3xl">call</span>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase mb-1">Contato</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm m-0">(62) 3607-3873</p>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 mt-4">
+<a class="bg-brand-cyan text-brand-black font-label-sm text-label-sm uppercase px-6 py-4 text-center hover:bg-brand-yellow transition-colors border border-brand-cyan hover:border-brand-yellow" href="https://www.google.com/maps/search/?api=1&amp;query=Fit+Training+Academia+Goi%C3%A2nia" rel="noopener noreferrer" target="_blank">
+                        TRAÇAR ROTA
+                    </a>
+<a class="border border-brand-yellow text-brand-yellow font-label-sm text-label-sm uppercase px-6 py-4 text-center hover:bg-brand-yellow hover:text-brand-black transition-colors" href="https://waze.com/ul?q=Fit%20Training%20Academia%20Goi%C3%A2nia&amp;navigate=yes" rel="noopener noreferrer" target="_blank">
+                        ABRIR NO WAZE
+                    </a>
+</div>
+<a class="font-label-sm text-label-sm uppercase text-on-surface-variant hover:text-brand-cyan transition-colors mt-2" href="https://wa.me/556236073873?text=Ol%C3%A1%2C%20quero%20saber%20como%20chegar%20na%20Fit%20Training." rel="noopener noreferrer" target="_blank">
+                    PEDIR REFERÊNCIA NO WHATSAPP
+                </a>
+</div>
+<div class="relative h-[480px] w-full border border-[#C8C8C8]/20 bg-brand-navy flex flex-col items-center justify-center gap-stack-md" data-alt="Placeholder for the embedded Google Maps iframe showing the gym location in Goiania. Replace with the real map embed once the full address is confirmed.">
+<span class="material-symbols-outlined text-brand-cyan text-6xl">map</span>
+<p class="font-label-sm text-label-sm uppercase text-on-surface-variant text-center px-8 m-0">Espaço reservado para o mapa. Inserir embed após confirmar o endereço.</p>
+</div>
+</div>
+</section>
+<!-- 10. CTA Final -->
+<section class="py-section-gap bg-brand-black border-y-2 border-brand-cyan" id="contato">
+<div class="max-w-7xl mx-auto px-container-margin flex flex-col items-center text-center gap-stack-lg">
+<span class="font-emphasis-accent text-emphasis-accent text-brand-yellow -rotate-6">Vamos</span>
+<h2 class="font-display-lg text-headline-lg-mobile md:text-display-lg uppercase text-on-surface leading-none m-0 max-w-4xl">
+                PRIMEIRA AULA <span class="text-brand-cyan">POR NOSSA CONTA</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                Agende sua aula experimental, conheça a estrutura e sinta o ambiente antes de decidir.
+            </p>
+<a class="bg-brand-cyan text-brand-black font-label-sm text-label-sm uppercase px-8 py-4 text-center hover:bg-brand-yellow transition-colors inline-block w-fit border border-brand-cyan hover:border-brand-yellow mt-4" href="https://wa.me/556236073873?text=Ol%C3%A1%2C%20quero%20agendar%20minha%20aula%20experimental%20na%20Fit%20Training." rel="noopener noreferrer" target="_blank">
+                AGENDAR AULA EXPERIMENTAL
+            </a>
+</div>
+</section>
+<!-- Extra. Aviso de demonstração, fora das 11 seções obrigatórias -->
+<section class="py-section-gap bg-brand-navy border-t border-outline-variant/20" id="demonstracao">
+<div class="max-w-7xl mx-auto px-container-margin flex flex-col gap-stack-lg">
+<div class="demo-tag"><span class="material-symbols-outlined">campaign</span>Sobre esta demonstração</div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase text-on-surface leading-tight max-w-3xl">
+                NADA AQUI ESTÁ <span class="text-brand-cyan">FECHADO</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+                Esta página é um modelo de demonstração. Números, valores, horários, depoimentos, endereço e fotos são ilustrativos e servem para mostrar estrutura, ritmo e possibilidades. Tudo abaixo pode ser trocado, removido ou reordenado conforme sua vontade.
+            </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter mt-4">
+<div class="border border-[#C8C8C8]/20 bg-brand-black p-6 flex items-start gap-4">
+<span class="material-symbols-outlined text-brand-cyan text-3xl shrink-0">palette</span>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase mb-1">Cores e tipografia</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm m-0">Paleta e fontes podem seguir outra direção visual.</p>
+</div>
+</div>
+<div class="border border-[#C8C8C8]/20 bg-brand-black p-6 flex items-start gap-4">
+<span class="material-symbols-outlined text-brand-cyan text-3xl shrink-0">edit</span>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase mb-1">Textos e chamadas</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm m-0">Cada título, parágrafo e botão é reescrito com sua voz.</p>
+</div>
+</div>
+<div class="border border-[#C8C8C8]/20 bg-brand-black p-6 flex items-start gap-4">
+<span class="material-symbols-outlined text-brand-cyan text-3xl shrink-0">photo_camera</span>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase mb-1">Fotos e imagens</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm m-0">As imagens atuais são genéricas. Entram fotos reais da unidade.</p>
+</div>
+</div>
+<div class="border border-[#C8C8C8]/20 bg-brand-black p-6 flex items-start gap-4">
+<span class="material-symbols-outlined text-brand-cyan text-3xl shrink-0">reorder</span>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase mb-1">Seções e ordem</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm m-0">Seções podem ser somadas, cortadas ou reposicionadas.</p>
+</div>
+</div>
+<div class="border border-[#C8C8C8]/20 bg-brand-black p-6 flex items-start gap-4">
+<span class="material-symbols-outlined text-brand-cyan text-3xl shrink-0">sell</span>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase mb-1">Planos e valores</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm m-0">Quantidade de planos, benefícios e preços conforme sua tabela.</p>
+</div>
+</div>
+<div class="border border-[#C8C8C8]/20 bg-brand-black p-6 flex items-start gap-4">
+<span class="material-symbols-outlined text-brand-cyan text-3xl shrink-0">hub</span>
+<div>
+<h3 class="font-label-sm text-label-sm text-on-surface uppercase mb-1">Contatos e integrações</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm m-0">WhatsApp, mapa, Instagram e formulários apontam para seus canais.</p>
+</div>
+</div>
+</div>
+<a class="bg-brand-cyan text-brand-black font-label-sm text-label-sm uppercase px-8 py-4 text-center hover:bg-brand-yellow transition-colors inline-block w-fit border border-brand-cyan hover:border-brand-yellow mt-8" href="https://wa.me/556236073873?text=Ol%C3%A1%2C%20vi%20a%20demonstra%C3%A7%C3%A3o%20e%20quero%20pedir%20ajustes%20na%20p%C3%A1gina." rel="noopener noreferrer" target="_blank">
+                PEDIR AJUSTE NO WHATSAPP
+            </a>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest py-12 border-t border-outline-variant/20">
+<div class="max-w-7xl mx-auto px-container-margin flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="font-headline-lg text-headline-lg text-primary italic uppercase tracking-tighter">FT</div>
+<div class="flex gap-6 text-label-sm font-label-sm uppercase">
+<a class="text-on-surface-variant hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">INSTAGRAM</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="https://wa.me/556236073873?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20a%20Fit%20Training!" rel="noopener noreferrer" target="_blank">WHATSAPP</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#localizacao">LOCALIZAÇÃO</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">STUDIO ATTRIBUTION</a>
+</div>
+<div class="text-label-sm font-label-sm uppercase text-on-surface-variant opacity-80 text-center md:text-right">
+<p class="text-brand-yellow">Modelo demonstrativo. Conteúdo ilustrativo, sujeito a alteração.</p>
+<p class="mt-2">2026 FIT TRAINING ACADEMIA. TODOS OS DIREITOS RESERVADOS.</p>
+<p class="mt-2 text-[10px]">Site desenvolvido por Evodev Studio</p>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scrolling for navigation, offset by the fixed demo bar + navbar
+        const siteHeader = document.getElementById('site-header');
+
+        function headerOffset() {
+            return siteHeader ? siteHeader.offsetHeight : 0;
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                // "#" on its own is not a valid selector and would throw in querySelector
+                if (!href || href === '#') {
+                    e.preventDefault();
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                    return;
+                }
+                const target = document.querySelector(href);
+                if (!target) return;
+                e.preventDefault();
+                window.scrollTo({
+                    top: target.getBoundingClientRect().top + window.scrollY - headerOffset(),
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple active state observer for nav links
+        const observerOptions = {
+            root: null,
+            // 20%/70% leaves a 10% tall detection band. -20%/-80% sums to 100% and
+            // collapses the root rect to zero height, so nothing ever intersects.
+            rootMargin: '-20% 0px -70% 0px',
+            threshold: 0
+        };
+
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    const match = document.querySelector(`.nav-link[href="#${id}"]`);
+                    // Sections without a navbar link (depoimentos, contato) must not clear the active state
+                    if (!match) return;
+                    document.querySelectorAll('.nav-link').forEach(link => {
+                        link.classList.remove('active', 'text-primary');
+                    });
+                    match.classList.add('active', 'text-primary');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section[id]').forEach((section) => {
+            observer.observe(section);
+        });
+
+        // Metrics: reveal on scroll, then count up once
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        function countUp(el) {
+            const target = parseFloat(el.dataset.count);
+            const decimals = parseInt(el.dataset.decimals || '0', 10);
+            if (reduceMotion) {
+                el.textContent = target.toFixed(decimals);
+                return;
+            }
+            const duration = 1400;
+            const start = performance.now();
+            const step = (now) => {
+                const p = Math.min((now - start) / duration, 1);
+                const eased = 1 - Math.pow(1 - p, 3);
+                el.textContent = (target * eased).toFixed(decimals);
+                if (p < 1) {
+                    requestAnimationFrame(step);
+                } else {
+                    el.textContent = target.toFixed(decimals);
+                }
+            };
+            requestAnimationFrame(step);
+        }
+
+        // Scroll position check rather than IntersectionObserver: these elements start
+        // at opacity 0, so the reveal must not depend on IO callbacks being delivered.
+        const metrics = Array.prototype.slice.call(document.querySelectorAll('.metric'));
+
+        function revealMetrics() {
+            let remaining = false;
+            metrics.forEach((m) => {
+                if (m.classList.contains('is-in')) return;
+                const r = m.getBoundingClientRect();
+                if (r.top < window.innerHeight * 0.85 && r.bottom > 0) {
+                    m.classList.add('is-in');
+                    const value = m.querySelector('[data-count]');
+                    if (value) countUp(value);
+                } else {
+                    remaining = true;
+                }
+            });
+            if (!remaining) {
+                window.removeEventListener('scroll', revealMetrics);
+                window.removeEventListener('resize', revealMetrics);
+            }
+        }
+
+        window.addEventListener('scroll', revealMetrics, { passive: true });
+        window.addEventListener('resize', revealMetrics, { passive: true });
+        revealMetrics();
+    </script>
+</body></html>
